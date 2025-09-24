@@ -1,0 +1,22 @@
+server:
+listen_addr: ":9100" # Puerto RAW de impresora
+ui_addr: ":8080" # UI / API HTTP
+max_concurrent_jobs: 8
+save_raw: true
+ocr_fallback: false # habilítalo si tienes tesseract
+
+
+paths:
+base: "./" # base del proyecto
+data: "data"
+logs: "logs"
+bin: "/usr/local/bin" # carpeta donde están pdftotext/mutool/gs/pcl6/tesseract
+
+
+converters:
+pdf:
+  prefer: "pdftotext" # opciones: pdftotext | mutool
+ps:
+  prefer: "gs" # usa gs para PS→PDF→TXT
+pcl:
+  prefer: "pcl6" # PCL→PDF→TXT (si no, intenta ps/ocr)
