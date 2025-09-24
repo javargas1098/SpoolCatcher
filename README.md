@@ -1,33 +1,53 @@
 # SpoolCatcher
 
-
 Emula una impresora tipo RAW/9100 y captura los trabajos en texto plano.
 
-
 ## Requisitos
-- Go 1.21+
+- Python 3.11+
 - **Herramientas de conversión** (instala idealmente todas):
-- `pdftotext` (Poppler) — preferida para PDF
-- `mutool` (MuPDF) — alternativa para PDF y soporte PS vía conversión
-- `gs` (Ghostscript) — para PS→PDF y fallback
-- `pcl6` (GhostPCL, opcional) — para PCL→PDF
-- `tesseract` (opcional) — OCR fallback si el PDF es escaneado
-
+  - `pdftotext` (Poppler) — preferida para PDF
+  - `mutool` (MuPDF) — alternativa para PDF y soporte PS vía conversión
+  - `gs` (Ghostscript) — para PS→PDF y fallback
+  - `pcl6` (GhostPCL, opcional) — para PCL→PDF
+  - `tesseract` (opcional) — OCR fallback si el PDF es escaneado
 
 > En Windows puedes instalar Poppler/MuPDF/Ghostscript con paquetes MSI o choco; en macOS con Homebrew; en Linux con apt/dnf/pacman.
 
+## Instalación Local
 
-## Instalación
 ```bash
-# Clonar y compilar
-cd spoolcatcher
-cp config.sample.yaml config.yaml
-# Ajusta rutas de binarios si es necesario
+# Instalar dependencias Python
+pip install -r requirements.txt
 
-
-# Compilar
-go build -o ./bin/spoolcatcher ./cmd/spoolcatcher
-
+# Ajustar configuración si es necesario
+# Editar config.yaml
 
 # Ejecutar
-./bin/spoolcatcher --config ./config.yaml
+python main.py --config config.yaml
+```
+
+## Docker Compose
+
+```bash
+# Construir y ejecutar
+docker-compose up -d
+
+# Ver logs
+docker-compose logs -f
+
+# Detener
+docker-compose down
+```
+
+## Puertos
+- **9100**: Puerto RAW de impresora (TCP)
+- **8080**: Interfaz web para ver trabajos capturados
+
+## Estructura de archivos
+```
+data/
+├── raw/     # Archivos originales capturados
+├── txt/     # Texto extraído
+├── json/    # Metadatos de trabajos
+└── tmp/     # Archivos temporales
+```
