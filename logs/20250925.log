@@ -1,0 +1,24 @@
+2025-09-25 20:31:22,115 - INFO - SpoolCatcher starting up...
+2025-09-25 20:31:22,117 - INFO - SpoolCatcher listening on :9100 (RAW/9100) — UI :8080
+2025-09-25 20:31:22,118 - INFO - Listening on 0.0.0.0:9100
+2025-09-25 20:31:22,121 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.18.0.2:8080
+2025-09-25 20:31:22,121 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 20:33:32,052 - INFO - 172.16.20.42 - - [25/Sep/2025 20:33:32] "GET / HTTP/1.1" 200 -
+2025-09-25 20:33:32,147 - INFO - 172.16.20.42 - - [25/Sep/2025 20:33:32] "GET /api/jobs HTTP/1.1" 200 -
+2025-09-25 20:33:32,396 - INFO - 172.16.20.42 - - [25/Sep/2025 20:33:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-25 20:33:39,413 - INFO - 172.16.20.196 - - [25/Sep/2025 20:33:39] "GET / HTTP/1.1" 200 -
+2025-09-25 20:33:39,512 - INFO - 172.16.20.196 - - [25/Sep/2025 20:33:39] "GET /api/jobs HTTP/1.1" 200 -
+2025-09-25 20:33:39,574 - INFO - 172.16.20.196 - - [25/Sep/2025 20:33:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-25 20:51:37,224 - INFO - 172.16.20.196 - - [25/Sep/2025 20:51:37] "GET / HTTP/1.1" 200 -
+2025-09-25 20:51:37,258 - INFO - 172.16.20.196 - - [25/Sep/2025 20:51:37] "GET /api/jobs HTTP/1.1" 200 -
+2025-09-25 21:01:32,352 - INFO - JOB 44853cf9-6590-4ae6-8a29-da1b48511819: connected from ('172.16.20.196', 55044)
+2025-09-25 21:01:32,362 - ERROR - JOB 44853cf9-6590-4ae6-8a29-da1b48511819: error Unsupported format: unknown
+2025-09-25 21:01:36,818 - INFO - 172.16.20.196 - - [25/Sep/2025 21:01:36] "GET / HTTP/1.1" 200 -
+2025-09-25 21:01:36,876 - INFO - 172.16.20.196 - - [25/Sep/2025 21:01:36] "GET /api/jobs HTTP/1.1" 200 -
+2025-09-25 21:07:55,409 - INFO - JOB 93cc73f4-1acb-4d57-89b8-937c5283890a: connected from ('172.16.20.196', 55053)
+2025-09-25 21:07:55,417 - ERROR - JOB 93cc73f4-1acb-4d57-89b8-937c5283890a: error Unsupported format: unknown
+2025-09-25 21:07:57,991 - INFO - 172.16.20.196 - - [25/Sep/2025 21:07:57] "GET / HTTP/1.1" 200 -
+2025-09-25 21:07:58,044 - INFO - 172.16.20.196 - - [25/Sep/2025 21:07:58] "GET /api/jobs HTTP/1.1" 200 -
