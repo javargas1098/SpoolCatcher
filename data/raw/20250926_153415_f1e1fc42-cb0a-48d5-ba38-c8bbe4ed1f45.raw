@@ -1,0 +1,31 @@
+E(s12H&l0OP-401
+PLEXA SAS ESP
+ESTACION CARTAGENA       REPORTE BACHE RECIBO DE GLP
+Saved    09/26/2025 10:35:31
+************************************************************************************************************************************
+PRODUCTO:     GLP                     TICKET NUMBER:    3300
+FECHA Y HORA  INICIAL:     09/25/2025 07:36:48
+FECHA Y HORA FINAL:        09/25/2025 11:39:03
+                              BRAZO 1
+METER ID:                     JH-1007
+METER TAG:                    FIT-401
+DENS OBS:                      0.5188     G/CC
+DENS BASE@60°F:                0.5376     G/CC
+PULSOS TOT:                  22609904
+M FACTOR:                      1.0087
+K FACTOR:                      500.00
+TEMPERATURA:                     29.5     deg C
+PRESION:                        127.0     PSIG
+FLUJO:                         190.55     KG/MIN
+I_MASS_FIN:                  25678074     KG
+I_MASS_INI:                  25632854     KG
+TOT_MASS_FIN:                25901473     KG
+TOT_MASS_INI:                25855860     KG
+************************************************************************************************************************************
+TOTALES BATCH:
+GROSS VOLUME:                23229.42     GAL
+GROSS STD VOLUME:            22415.32     GAL
+I MASS:                         45220     KG
+TOTAL MASS:                     45613     KG
+************************************************************************************************************************************
+E

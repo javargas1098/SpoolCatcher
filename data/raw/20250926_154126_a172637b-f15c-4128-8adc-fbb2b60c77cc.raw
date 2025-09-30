@@ -1,0 +1,30 @@
+E(s10H&l0O  P-101
+  PLEXA SAS ESP
+  ESTACION CARTAGENA       REPORTE BACHE  DESPACHO PGR
+  Saved    09/26/2025 10:42:42
+  ************************************************************************************************************************************
+  PRODUCTO:     PGR                     TICKET NUMBER:    7361
+  FECHA Y HORA  INICIAL:    09/25/2025 21:26:24
+  FECHA Y HORA FINAL:       09/25/2025 22:24:39
+  METER ID:                           KF-1001
+  METER TAG:                          FIT-101
+  PULSOS TOT:                        13253185
+  M FACTOR:                            1.0043
+  K FACTOR                             500.00
+  DENS OBS:                            0.4929         G/CC
+  DENS @60°F:                          0.5113         G/CC
+  TEMPERATURA:                           32.9        deg C
+  PRESION:                              325.0          PSI
+  FLUJO:                               493.40       KG/MIN
+  I_MASS_FIN:                       190329120           KG
+  I_MASS_INI:                       190302614           KG
+  TOT_MASS_FIN:                     191373984           KG
+  TOT_MASS_INI:                     191347364           KG
+  ************************************************************************************************************************************
+  TOTALES BATCH DESPACHO PGR
+  GROSS VOLUME:                      14267.43          GAL
+  GROSS STD VOLUME:                  13753.98          GAL
+  I_MASS:                               26506           KG
+  TOTAL MASS:                           26620           KG
+  ************************************************************************************************************************************
+E
